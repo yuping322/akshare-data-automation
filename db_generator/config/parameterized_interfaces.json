@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "description": "Configuration for parameterized AKShare interfaces that require code parameters",
+  "excluded_interfaces": [
+    "stock_zh_a_hist",
+    "stock_zh_a_hist_000001",
+    "stock_zh_a_hist_tx",
+    "stock_zh_a_hist_min_em",
+    "stock_zh_a_hist_pre_min_em",
+    "index_zh_a_hist",
+    "index_zh_a_hist_min_em"
+  ],
+  "excluded_reason": {
+    "stock_zh_a_hist": "Already handled by duckdb_ingest.py using hangqing/daily_data/ CSV files",
+    "index_zh_a_hist": "Already handled by index_ingest.py for index historical data"
+  },
+  "parameterized_interfaces": [
+    {
+      "interface_name": "stock_individual_fund_flow",
+      "parameter_type": "stock_code",
+      "parameter_name": "stock",
+      "additional_params": {
+        "market": "auto"
+      },
+      "description": "Individual stock fund flow data",
+      "database": "stock",
+      "table": "stock_individual_fund_flow",
+      "frequency": "daily"
+    },
+    {
+      "interface_name": "stock_financial_abstract",
+      "parameter_type": "stock_code",
+      "parameter_name": "symbol",
+      "description": "Stock financial abstract data",
+      "database": "stock",
+      "table": "stock_financial_abstract",
+      "frequency": "daily"
+    },
+    {
+      "interface_name": "stock_balance_sheet_by_report_em",
+      "parameter_type": "stock_code",
+      "parameter_name": "symbol",
+      "description": "Stock balance sheet by report",
+      "database": "stock",
+      "table": "stock_balance_sheet_by_report_em",
+      "frequency": "daily"
+    },
+    {
+      "interface_name": "stock_balance_sheet_by_yearly_em",
+      "parameter_type": "stock_code",
+      "parameter_name": "symbol",
+      "description": "Stock balance sheet by year",
+      "database": "stock",
+      "table": "stock_balance_sheet_by_yearly_em",
+      "frequency": "yearly"
+    },
+    {
+      "interface_name": "fund_etf_hist_em",
+      "parameter_type": "fund_code",
+      "parameter_name": "symbol",
+      "additional_params": {
+        "period": "daily",
+        "adjust": ""
+      },
+      "description": "ETF historical data",
+      "database": "fund_public",
+      "table": "fund_etf_hist_em",
+      "frequency": "daily"
+    },
+    {
+      "interface_name": "bond_zh_hs_cov_daily",
+      "parameter_type": "bond_code",
+      "parameter_name": "symbol",
+      "description": "Convertible bond daily data",
+      "database": "bond",
+      "table": "bond_zh_hs_cov_daily",
+      "frequency": "daily"
+    }
+  ],
+  "code_list_sources": {
+    "stock_code": {
+      "interface": "stock_zh_a_spot_em",
+      "code_field": "代码",
+      "description": "Get all A-share stock codes from real-time spot data"
+    },
+    "fund_code": {
+      "interface": "fund_etf_spot_em",
+      "code_field": "代码",
+      "description": "Get all ETF fund codes from real-time spot data"
+    },
+    "bond_code": {
+      "interface": "bond_zh_cov",
+      "code_field": "债券代码",
+      "description": "Get all convertible bond codes"
+    }
+  }
+}

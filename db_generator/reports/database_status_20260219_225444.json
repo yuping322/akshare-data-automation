@@ -1,0 +1,50 @@
+[
+  {
+    "database": "stock",
+    "total_tables": 367,
+    "non_empty_tables": 279,
+    "total_rows": 1177069
+  },
+  {
+    "database": "index",
+    "total_tables": 87,
+    "non_empty_tables": 81,
+    "total_rows": 100044
+  },
+  {
+    "database": "fund_public",
+    "total_tables": 73,
+    "non_empty_tables": 60,
+    "total_rows": 188642
+  },
+  {
+    "database": "fund_private",
+    "total_tables": 14,
+    "non_empty_tables": 6,
+    "total_rows": 254134
+  },
+  {
+    "database": "bond",
+    "total_tables": 39,
+    "non_empty_tables": 33,
+    "total_rows": 45654
+  },
+  {
+    "database": "futures",
+    "total_tables": 50,
+    "non_empty_tables": 29,
+    "total_rows": 25501
+  },
+  {
+    "database": "macro",
+    "total_tables": 214,
+    "non_empty_tables": 194,
+    "total_rows": 218245
+  },
+  {
+    "database": "qdii",
+    "total_tables": 3,
+    "non_empty_tables": 2,
+    "total_rows": 40
+  }
+]

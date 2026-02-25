@@ -1,0 +1,83 @@
+== Coverage ==
+reports: 29483
+charts:  29483
+concepts: 442
+date range: 20250821 .. 20260209 (unique dates: 173)
+
+== Per-concept date coverage ==
+min/median/mean/max: 5 / 62.0 / 66.70 / 173
+
+Top 10 concepts by coverage (dates count):
+  昨日涨停	173
+  昨日连板_含一字	173
+  昨日涨停_含一字	173
+  昨日连板	173
+  高带宽内存	149
+  存储芯片	147
+  TOPCon电池	146
+  超导概念	145
+  昨日触板	143
+  氦气概念	134
+
+Bottom 10 concepts by coverage (dates count):
+  反内卷概念	5
+  中药概念	12
+  进口博览	17
+  户外露营	18
+  幽门螺杆菌概念	18
+  2025三季报扭亏	19
+  AB股	19
+  2025三季报预减	20
+  净水概念	20
+  婴童概念	20
+
+== Per-date concept coverage ==
+min/median/mean/max: 51 / 105 / 170.42 / 411
+Top 10 dates by concept count:
+  20260115	411
+  20260118	410
+  20260119	410
+  20260117	410
+  20260116	409
+  20250827	408
+  20250828	408
+  20250825	407
+  20260120	407
+  20250824	403
+
+== Weekday distribution (unique dates) ==
+  Mon: 25
+  Tue: 24
+  Wed: 24
+  Thu: 25
+  Fri: 25
+  Sat: 25
+  Sun: 25
+
+== Gaps per concept (missing dates inside coverage range) ==
+min/median/mean/max: 0 / 101.0 / 96.88 / 151
+
+== Report window length & anomaly types ==
+Window length distribution (days):
+  5: 12466
+  7: 15513
+  9: 817
+  11: 97
+  15: 590
+
+Top anomaly types:
+  成交量异常(1.68倍均值): 644
+  成交量异常(1.70倍均值): 632
+  成交量异常(1.64倍均值): 626
+  成交量异常(1.74倍均值): 611
+  成交量异常(1.69倍均值): 605
+  成交量异常(1.54倍均值): 598
+  成交量异常(1.62倍均值): 597
+  成交量异常(1.59倍均值): 590
+  成交量异常(1.71倍均值): 587
+  成交量异常(1.66倍均值): 573
+  成交量异常(1.65倍均值): 569
+  成交量异常(1.58倍均值): 567
+  成交量异常(1.76倍均值): 559
+  成交量异常(1.60倍均值): 559
+  成交量异常(1.56倍均值): 557

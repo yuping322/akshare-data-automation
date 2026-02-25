@@ -1,0 +1,582 @@
+{
+  "generated_at": "2026-02-21T11:11:06.190662",
+  "summary": {
+    "total_updates": 800,
+    "successful_updates": 100,
+    "failed_updates": 2,
+    "skipped_updates": 698,
+    "total_new_rows": 39769,
+    "success_rate": 12.5
+  },
+  "by_database": {
+    "stock": {
+      "total": 309,
+      "success": 46,
+      "failed": 0,
+      "skipped": 263,
+      "new_rows": 21908
+    },
+    "macro": {
+      "total": 222,
+      "success": 32,
+      "failed": 0,
+      "skipped": 190,
+      "new_rows": 15541
+    },
+    "fund_public": {
+      "total": 72,
+      "success": 3,
+      "failed": 0,
+      "skipped": 69,
+      "new_rows": 796
+    },
+    "fund_private": {
+      "total": 2,
+      "success": 0,
+      "failed": 0,
+      "skipped": 2,
+      "new_rows": 0
+    },
+    "index": {
+      "total": 120,
+      "success": 10,
+      "failed": 0,
+      "skipped": 110,
+      "new_rows": 1490
+    },
+    "bond": {
+      "total": 36,
+      "success": 3,
+      "failed": 0,
+      "skipped": 33,
+      "new_rows": 5
+    },
+    "futures": {
+      "total": 28,
+      "success": 6,
+      "failed": 2,
+      "skipped": 20,
+      "new_rows": 29
+    },
+    "qdii": {
+      "total": 11,
+      "success": 0,
+      "failed": 0,
+      "skipped": 11,
+      "new_rows": 0
+    }
+  },
+  "by_status": {
+    "success": 100,
+    "skipped": 698,
+    "failed": 2
+  },
+  "top_interfaces": [
+    {
+      "interface": "stock.stock_esg_hz_sina",
+      "new_rows": 12500
+    },
+    {
+      "interface": "stock.stock_hk_spot",
+      "new_rows": 5472
+    },
+    {
+      "interface": "macro.macro_euro_lme_stock",
+      "new_rows": 2617
+    },
+    {
+      "interface": "macro.macro_china_shibor_all",
+      "new_rows": 2225
+    },
+    {
+      "interface": "macro.macro_china_hk_market_info",
+      "new_rows": 2191
+    },
+    {
+      "interface": "macro.macro_usa_cftc_merchant_currency_holding",
+      "new_rows": 1906
+    },
+    {
+      "interface": "macro.macro_usa_cftc_c_holding",
+      "new_rows": 1906
+    },
+    {
+      "interface": "macro.macro_usa_cftc_merchant_goods_holding",
+      "new_rows": 1906
+    },
+    {
+      "interface": "macro.macro_usa_cftc_nc_holding",
+      "new_rows": 1906
+    },
+    {
+      "interface": "stock.stock_us_hist_min_em",
+      "new_rows": 1564
+    }
+  ],
+  "errors": [
+    {
+      "interface": "futures_foreign_hist",
+      "database": "futures",
+      "error": "Binder Error: table futures_foreign_hist has 6 columns but 8 values were supplied",
+      "time": "2026-02-21 09:34:06.642383"
+    },
+    {
+      "interface": "futures_foreign_hist",
+      "database": "futures",
+      "error": "Binder Error: table futures_foreign_hist has 6 columns but 8 values were supplied",
+      "time": "2026-02-20 18:51:20.655403"
+    }
+  ],
+  "recent_updates": [
+    {
+      "interface": "stock_hk_spot",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 2736,
+      "update_time": "2026-02-21 09:49:35.203054",
+      "status": "success",
+      "error_message": null
+    },
+    {
+      "interface": "stock_hk_hot_rank_detail_realtime_em",
+      "database": "stock",
+      "last_date": "2026-02-21",
+      "new_rows": 59,
+      "update_time": "2026-02-21 09:49:24.295199",
+      "status": "success",
+      "error_message": null
+    },
+    {
+      "interface": "stock_hsgt_fund_min_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:49:22.939514",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_us_hist_min_em",
+      "database": "stock",
+      "last_date": "2026-02-21",
+      "new_rows": 391,
+      "update_time": "2026-02-21 09:49:20.839521",
+      "status": "success",
+      "error_message": null
+    },
+    {
+      "interface": "stock_hot_rank_detail_realtime_em",
+      "database": "stock",
+      "last_date": "2026-02-21",
+      "new_rows": 59,
+      "update_time": "2026-02-21 09:49:19.878528",
+      "status": "success",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zh_a_hist_pre_min_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:49:18.568927",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_hk_hist_min_em",
+      "database": "stock",
+      "last_date": "2026-02-20",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:49:15.313106",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_board_concept_hist_min_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:49:11.309370",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zh_a_hist_min_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:49:08.358047",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_board_industry_hist_min_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:49:07.083347",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zh_a_gbjg_em",
+      "database": "stock",
+      "last_date": "2025-12-17",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:49:04.896341",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zcfz_bj_em",
+      "database": "stock",
+      "last_date": "2025-09-29",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:49:03.479699",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_repurchase_em",
+      "database": "stock",
+      "last_date": "2026-02-14",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:49:01.225875",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_hk_hist",
+      "database": "stock",
+      "last_date": "2024-03-11",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:54.081910",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_comment_detail_scrd_desire_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:51.565581",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_financial_hk_analysis_indicator_em",
+      "database": "stock",
+      "last_date": "2024-12-31",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:50.544721",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zh_a_hist",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:48.508105",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_value_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:47.382529",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_hk_security_profile_em",
+      "database": "stock",
+      "last_date": "2006-07-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:44.256650",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_fhps_em",
+      "database": "stock",
+      "last_date": "2024-11-07",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:43.326167",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_gpzy_profile_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:39.730289",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zh_a_hist_tx",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:38.296807",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_us_daily",
+      "database": "stock",
+      "last_date": "2026-02-20",
+      "new_rows": 1,
+      "update_time": "2026-02-21 09:48:15.914727",
+      "status": "success",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zh_a_cdr_daily",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:14.633090",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_hot_rank_relate_em",
+      "database": "stock",
+      "last_date": "2026-02-21",
+      "new_rows": 10,
+      "update_time": "2026-02-21 09:48:13.488194",
+      "status": "success",
+      "error_message": null
+    },
+    {
+      "interface": "news_trade_notify_suspend_baidu",
+      "database": "stock",
+      "last_date": "2025-11-26",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:12.154161",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zcfz_em",
+      "database": "stock",
+      "last_date": "2026-01-31",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:09.808845",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zh_valuation_baidu",
+      "database": "stock",
+      "last_date": "2026-02-20",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:48:00.476655",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_pg_em",
+      "database": "stock",
+      "last_date": "2023-11-30",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:59.512037",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_sy_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:57.470933",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_dzjy_sctj",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:51.418992",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_ipo_review_em",
+      "database": "stock",
+      "last_date": "2026-02-24",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:47.487863",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_financial_us_report_em",
+      "database": "stock",
+      "last_date": "2025-12-31",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:41.408718",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_sgt_settlement_exchange_rate_sse",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:39.746233",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_register_kcb",
+      "database": "stock",
+      "last_date": "2026-02-11",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:37.677998",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_hsgt_stock_statistics_em",
+      "database": "stock",
+      "last_date": "2024-01-10",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:36.043995",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_register_bj",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:34.677761",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zh_a_daily",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:32.736676",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_hk_hot_rank_detail_em",
+      "database": "stock",
+      "last_date": "2026-02-21",
+      "new_rows": 1,
+      "update_time": "2026-02-21 09:47:30.389230",
+      "status": "success",
+      "error_message": null
+    },
+    {
+      "interface": "stock_history_dividend",
+      "database": "stock",
+      "last_date": "2025-09-26",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:28.654938",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_register_all_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:26.783929",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_individual_fund_flow",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:22.390999",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_zygc_em",
+      "database": "stock",
+      "last_date": "2025-06-30",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:21.483377",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_lrb_em",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:19.412700",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_register_cyb",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:13.706316",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_qbzf_em",
+      "database": "stock",
+      "last_date": "2026-02-05",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:11.233130",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_yysj_em",
+      "database": "stock",
+      "last_date": "2020-05-06",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:47:04.357522",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_analyst_detail_em",
+      "database": "stock",
+      "last_date": "2025-11-26",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:46:59.853364",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_sector_fund_flow_hist",
+      "database": "stock",
+      "last_date": "2026-02-13",
+      "new_rows": 0,
+      "update_time": "2026-02-21 09:46:58.866575",
+      "status": "skipped",
+      "error_message": null
+    },
+    {
+      "interface": "stock_us_valuation_baidu",
+      "database": "stock",
+      "last_date": "2026-02-20",
+      "new_rows": 1,
+      "update_time": "2026-02-21 09:46:54.747713",
+      "status": "success",
+      "error_message": null
+    }
+  ]
+}

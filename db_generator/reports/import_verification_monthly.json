@@ -1,0 +1,56 @@
+{
+  "perfect_match": [
+    {
+      "interface": "bond_composite_index_cbond",
+      "database": "bond",
+      "table": "bond_composite_index_cbond",
+      "csv_rows": 6033,
+      "db_rows": 6033,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_new_composite_index_cbond",
+      "database": "bond",
+      "table": "bond_new_composite_index_cbond",
+      "csv_rows": 6033,
+      "db_rows": 6033,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "drewry_wci_index",
+      "database": "index",
+      "table": "drewry_wci_index",
+      "csv_rows": 512,
+      "db_rows": 512,
+      "match": true,
+      "status": "perfect_match"
+    }
+  ],
+  "close_match": [],
+  "not_imported": [],
+  "row_count_mismatch": [],
+  "table_not_found": [],
+  "database_unknown": [
+    {
+      "interface": "air_quality_rank",
+      "database": "unknown",
+      "table": "air_quality_rank",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "car_sale_rank_gasgoo",
+      "database": "unknown",
+      "table": "car_sale_rank_gasgoo",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    }
+  ],
+  "other_errors": []
+}

@@ -1,0 +1,280 @@
+{
+  "total_failed": 45,
+  "categories": {
+    "column_mismatch": 41,
+    "type_conversion": 4,
+    "other": 0
+  },
+  "failed_imports": [
+    {
+      "interface_name": "stock_share_change_cninfo",
+      "database": "stock",
+      "table": "stock_share_change_cninfo",
+      "error": "Binder Error: table stock_share_change_cninfo has 44 columns but 38 values were supplied"
+    },
+    {
+      "interface_name": "stock_allotment_cninfo",
+      "database": "stock",
+      "table": "stock_allotment_cninfo",
+      "error": "Binder Error: table stock_allotment_cninfo has 57 columns but 55 values were supplied"
+    },
+    {
+      "interface_name": "stock_dividend_cninfo",
+      "database": "stock",
+      "table": "stock_dividend_cninfo",
+      "error": "Conversion Error: Could not convert string '中期分红' to DOUBLE when casting from source column 分红类型"
+    },
+    {
+      "interface_name": "macro_china_supply_of_money",
+      "database": "macro",
+      "table": "macro_china_supply_of_money",
+      "error": "Binder Error: table macro_china_supply_of_money has 17 columns but 11 values were supplied"
+    },
+    {
+      "interface_name": "stock_financial_report_sina",
+      "database": "stock",
+      "table": "stock_financial_report_sina",
+      "error": "Binder Error: table stock_financial_report_sina has 147 columns but 143 values were supplied"
+    },
+    {
+      "interface_name": "stock_esg_rft_sina",
+      "database": "stock",
+      "table": "stock_esg_rft_sina",
+      "error": "Conversion Error: Could not convert string '2026-01-17' to DOUBLE when casting from source column 环境总评日期"
+    },
+    {
+      "interface_name": "sw_index_third_cons",
+      "database": "index",
+      "table": "sw_index_third_cons",
+      "error": "Binder Error: table sw_index_third_cons has 17 columns but 13 values were supplied"
+    },
+    {
+      "interface_name": "stock_yjyg_em",
+      "database": "stock",
+      "table": "stock_yjyg_em",
+      "error": "Conversion Error: Could not convert string '预计2020年1-3月扣除非经常性损益后的净利润盈利:2,076.02万元,同比上年增长:78.13%。' to DOUBLE when casting from source column 业绩变动"
+    },
+    {
+      "interface_name": "stock_zh_valuation_comparison_em",
+      "database": "stock",
+      "table": "stock_zh_valuation_comparison_em",
+      "error": "Binder Error: table stock_zh_valuation_comparison_em has 20 columns but 2 values were supplied"
+    },
+    {
+      "interface_name": "fund_value_estimation_em",
+      "database": "fund_public",
+      "table": "fund_value_estimation_em",
+      "error": "Binder Error: table fund_value_estimation_em has 9 columns but 2 values were supplied"
+    },
+    {
+      "interface_name": "stock_sector_fund_flow_rank",
+      "database": "stock",
+      "table": "stock_sector_fund_flow_rank",
+      "error": "Binder Error: table stock_sector_fund_flow_rank has 14 columns but 3 values were supplied"
+    },
+    {
+      "interface_name": "stock_dxsyl_em",
+      "database": "stock",
+      "table": "stock_dxsyl_em",
+      "error": "Binder Error: table stock_dxsyl_em has 17 columns but 9 values were supplied"
+    },
+    {
+      "interface_name": "fund_money_fund_daily_em",
+      "database": "fund_public",
+      "table": "fund_money_fund_daily_em",
+      "error": "Binder Error: table fund_money_fund_daily_em has 13 columns but 7 values were supplied"
+    },
+    {
+      "interface_name": "futures_comex_inventory",
+      "database": "futures",
+      "table": "futures_comex_inventory",
+      "error": "Binder Error: table futures_comex_inventory has 4 columns but 2 values were supplied"
+    },
+    {
+      "interface_name": "stock_dzjy_mrtj",
+      "database": "stock",
+      "table": "stock_dzjy_mrtj",
+      "error": "Binder Error: table stock_dzjy_mrtj has 12 columns but 11 values were supplied"
+    },
+    {
+      "interface_name": "fund_rating_sh",
+      "database": "fund_public",
+      "table": "fund_rating_sh",
+      "error": "Binder Error: table fund_rating_sh has 16 columns but 12 values were supplied"
+    },
+    {
+      "interface_name": "fund_open_fund_daily_em",
+      "database": "fund_public",
+      "table": "fund_open_fund_daily_em",
+      "error": "Binder Error: table fund_open_fund_daily_em has 11 columns but 7 values were supplied"
+    },
+    {
+      "interface_name": "fund_etf_fund_daily_em",
+      "database": "fund_public",
+      "table": "fund_etf_fund_daily_em",
+      "error": "Binder Error: table fund_etf_fund_daily_em has 11 columns but 7 values were supplied"
+    },
+    {
+      "interface_name": "fund_overview_em",
+      "database": "fund_public",
+      "table": "fund_overview_em",
+      "error": "Binder Error: table fund_overview_em has 18 columns but 17 values were supplied"
+    },
+    {
+      "interface_name": "stock_yjkb_em",
+      "database": "stock",
+      "table": "stock_yjkb_em",
+      "error": "Binder Error: table stock_yjkb_em has 16 columns but 8 values were supplied"
+    },
+    {
+      "interface_name": "stock_zh_a_stop_em",
+      "database": "stock",
+      "table": "stock_zh_a_stop_em",
+      "error": "Conversion Error: Could not convert string '-' to DOUBLE when casting from source column 市盈率_动态"
+    },
+    {
+      "interface_name": "stock_hsgt_board_rank_em",
+      "database": "stock",
+      "table": "stock_hsgt_board_rank_em",
+      "error": "Binder Error: table stock_hsgt_board_rank_em has 17 columns but 3 values were supplied"
+    },
+    {
+      "interface_name": "fund_rating_zs",
+      "database": "fund_public",
+      "table": "fund_rating_zs",
+      "error": "Binder Error: table fund_rating_zs has 13 columns but 11 values were supplied"
+    },
+    {
+      "interface_name": "stock_research_report_em",
+      "database": "stock",
+      "table": "stock_research_report_em",
+      "error": "Binder Error: table stock_research_report_em has 16 columns but 10 values were supplied"
+    },
+    {
+      "interface_name": "stock_hsgt_hold_stock_em",
+      "database": "stock",
+      "table": "stock_hsgt_hold_stock_em",
+      "error": "Binder Error: table stock_hsgt_hold_stock_em has 16 columns but 4 values were supplied"
+    },
+    {
+      "interface_name": "stock_analyst_detail_em",
+      "database": "stock",
+      "table": "stock_analyst_detail_em",
+      "error": "Binder Error: table stock_analyst_detail_em has 9 columns but 8 values were supplied"
+    },
+    {
+      "interface_name": "stock_lhb_yybph_em",
+      "database": "stock",
+      "table": "stock_lhb_yybph_em",
+      "error": "Binder Error: table stock_lhb_yybph_em has 17 columns but 1 values were supplied"
+    },
+    {
+      "interface_name": "stock_main_fund_flow",
+      "database": "stock",
+      "table": "stock_main_fund_flow",
+      "error": "Binder Error: table stock_main_fund_flow has 14 columns but 2 values were supplied"
+    },
+    {
+      "interface_name": "stock_ipo_review_em",
+      "database": "stock",
+      "table": "stock_ipo_review_em",
+      "error": "Binder Error: table stock_ipo_review_em has 13 columns but 11 values were supplied"
+    },
+    {
+      "interface_name": "stock_hk_security_profile_em",
+      "database": "stock",
+      "table": "stock_hk_security_profile_em",
+      "error": "Binder Error: table stock_hk_security_profile_em has 14 columns but 12 values were supplied"
+    },
+    {
+      "interface_name": "stock_hk_financial_indicator_em",
+      "database": "stock",
+      "table": "stock_hk_financial_indicator_em",
+      "error": "Binder Error: table stock_hk_financial_indicator_em has 21 columns but 3 values were supplied"
+    },
+    {
+      "interface_name": "stock_cyq_em",
+      "database": "stock",
+      "table": "stock_cyq_em",
+      "error": "Binder Error: table stock_cyq_em has 9 columns but 5 values were supplied"
+    },
+    {
+      "interface_name": "stock_value_em",
+      "database": "stock",
+      "table": "stock_value_em",
+      "error": "Binder Error: table stock_value_em has 13 columns but 11 values were supplied"
+    },
+    {
+      "interface_name": "fund_rating_ja",
+      "database": "fund_public",
+      "table": "fund_rating_ja",
+      "error": "Binder Error: table fund_rating_ja has 14 columns but 12 values were supplied"
+    },
+    {
+      "interface_name": "stock_analyst_rank_em",
+      "database": "stock",
+      "table": "stock_analyst_rank_em",
+      "error": "Binder Error: table stock_analyst_rank_em has 16 columns but 14 values were supplied"
+    },
+    {
+      "interface_name": "stock_zh_a_gbjg_em",
+      "database": "stock",
+      "table": "stock_zh_a_gbjg_em",
+      "error": "Binder Error: table stock_zh_a_gbjg_em has 9 columns but 6 values were supplied"
+    },
+    {
+      "interface_name": "stock_cy_a_spot_em",
+      "database": "stock",
+      "table": "stock_cy_a_spot_em",
+      "error": "Binder Error: table stock_cy_a_spot_em has 23 columns but 22 values were supplied"
+    },
+    {
+      "interface_name": "stock_new_a_spot_em",
+      "database": "stock",
+      "table": "stock_new_a_spot_em",
+      "error": "Binder Error: table stock_new_a_spot_em has 24 columns but 23 values were supplied"
+    },
+    {
+      "interface_name": "stock_bj_a_spot_em",
+      "database": "stock",
+      "table": "stock_bj_a_spot_em",
+      "error": "Binder Error: table stock_bj_a_spot_em has 23 columns but 22 values were supplied"
+    },
+    {
+      "interface_name": "stock_zh_b_spot_em",
+      "database": "stock",
+      "table": "stock_zh_b_spot_em",
+      "error": "Binder Error: table stock_zh_b_spot_em has 23 columns but 22 values were supplied"
+    },
+    {
+      "interface_name": "futures_spot_stock",
+      "database": "futures",
+      "table": "futures_spot_stock",
+      "error": "Binder Error: table futures_spot_stock has 10 columns but 5 values were supplied"
+    },
+    {
+      "interface_name": "stock_zh_a_spot_em",
+      "database": "stock",
+      "table": "stock_zh_a_spot_em",
+      "error": "Binder Error: table stock_zh_a_spot_em has 23 columns but 22 values were supplied"
+    },
+    {
+      "interface_name": "stock_kc_a_spot_em",
+      "database": "stock",
+      "table": "stock_kc_a_spot_em",
+      "error": "Binder Error: table stock_kc_a_spot_em has 23 columns but 22 values were supplied"
+    },
+    {
+      "interface_name": "stock_sz_a_spot_em",
+      "database": "stock",
+      "table": "stock_sz_a_spot_em",
+      "error": "Binder Error: table stock_sz_a_spot_em has 23 columns but 22 values were supplied"
+    },
+    {
+      "interface_name": "stock_sh_a_spot_em",
+      "database": "stock",
+      "table": "stock_sh_a_spot_em",
+      "error": "Binder Error: table stock_sh_a_spot_em has 23 columns but 22 values were supplied"
+    }
+  ]
+}

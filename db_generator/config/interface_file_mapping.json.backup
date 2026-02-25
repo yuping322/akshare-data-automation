@@ -1,0 +1,219 @@
+{
+  "air_city_table": {
+    "frequency": "static",
+    "file_path": "downloaded_data/static/air_city_table.csv",
+    "file_size_mb": 0.01,
+    "database": "unknown",
+    "table": "air_city_table"
+  },
+  "air_quality_hebei": {
+    "frequency": "quarterly",
+    "file_path": "downloaded_data/quarterly/air_quality_hebei.csv",
+    "file_size_mb": 0.05,
+    "database": "unknown",
+    "table": "air_quality_hebei"
+  },
+  "air_quality_hist": {
+    "frequency": "daily",
+    "file_path": "downloaded_data/daily/air_quality_hist.csv",
+    "file_size_mb": 0.03,
+    "database": "unknown",
+    "table": "air_quality_hist"
+  },
+  "air_quality_rank": {
+    "frequency": "monthly",
+    "file_path": "downloaded_data/monthly/air_quality_rank.csv",
+    "file_size_mb": 0.01,
+    "database": "unknown",
+    "table": "air_quality_rank"
+  },
+  "amac_fund_abs": {
+    "frequency": "static",
+    "file_path": "downloaded_data/static/amac_fund_abs.csv",
+    "file_size_mb": 1.9,
+    "database": "fund_private",
+    "table": "amac_fund_abs"
+  },
+  "bond_composite_index_cbond": {
+    "frequency": "monthly",
+    "file_path": "downloaded_data/monthly/bond_composite_index_cbond.csv",
+    "file_size_mb": 0.11,
+    "database": "bond",
+    "table": "bond_composite_index_cbond"
+  },
+  "bond_new_composite_index_cbond": {
+    "frequency": "monthly",
+    "file_path": "downloaded_data/monthly/bond_new_composite_index_cbond.csv",
+    "file_size_mb": 0.11,
+    "database": "bond",
+    "table": "bond_new_composite_index_cbond"
+  },
+  "car_sale_rank_gasgoo": {
+    "frequency": "monthly",
+    "file_path": "downloaded_data/monthly/car_sale_rank_gasgoo.csv",
+    "file_size_mb": 0.0,
+    "database": "unknown",
+    "table": "car_sale_rank_gasgoo"
+  },
+  "drewry_wci_index": {
+    "frequency": "monthly",
+    "file_path": "downloaded_data/monthly/drewry_wci_index.csv",
+    "file_size_mb": 0.01,
+    "database": "index",
+    "table": "drewry_wci_index"
+  },
+  "bond_cb_adj_logs_jsl": {
+    "frequency": "quarterly",
+    "file_path": "downloaded_data/quarterly/bond_cb_adj_logs_jsl.csv",
+    "file_size_mb": 0.0,
+    "database": "bond",
+    "table": "bond_cb_adj_logs_jsl"
+  },
+  "bond_cb_index_jsl": {
+    "frequency": "quarterly",
+    "file_path": "downloaded_data/quarterly/bond_cb_index_jsl.csv",
+    "file_size_mb": 0.04,
+    "database": "bond",
+    "table": "bond_cb_index_jsl"
+  },
+  "bond_cb_jsl": {
+    "frequency": "quarterly",
+    "file_path": "downloaded_data/quarterly/bond_cb_jsl.csv",
+    "file_size_mb": 0.0,
+    "database": "bond",
+    "table": "bond_cb_jsl"
+  },
+  "fx_pair_quote": {
+    "frequency": "quarterly",
+    "file_path": "downloaded_data/quarterly/fx_pair_quote.csv",
+    "file_size_mb": 0.0,
+    "database": "unknown",
+    "table": "fx_pair_quote"
+  },
+  "bond_deal_summary_sse": {
+    "frequency": "realtime",
+    "file_path": "downloaded_data/realtime/bond_deal_summary_sse.csv",
+    "file_size_mb": 0.0,
+    "database": "bond",
+    "table": "bond_deal_summary_sse"
+  },
+  "bond_spot_deal": {
+    "frequency": "realtime",
+    "file_path": "downloaded_data/realtime/bond_spot_deal.csv",
+    "file_size_mb": 0.01,
+    "database": "bond",
+    "table": "bond_spot_deal"
+  },
+  "bond_spot_quote": {
+    "frequency": "realtime",
+    "file_path": "downloaded_data/realtime/bond_spot_quote.csv",
+    "file_size_mb": 0.0,
+    "database": "bond",
+    "table": "bond_spot_quote"
+  },
+  "bond_zh_hs_cov_spot": {
+    "frequency": "realtime",
+    "file_path": "downloaded_data/realtime/bond_zh_hs_cov_spot.csv",
+    "file_size_mb": 0.05,
+    "database": "bond",
+    "table": "bond_zh_hs_cov_spot"
+  },
+  "business_value_artist": {
+    "frequency": "realtime",
+    "file_path": "downloaded_data/realtime/business_value_artist.csv",
+    "file_size_mb": 0.01,
+    "database": "unknown",
+    "table": "business_value_artist"
+  },
+  "amac_fund_info": {
+    "frequency": "static",
+    "file_path": "downloaded_data/static/amac_fund_info.csv",
+    "file_size_mb": 33.06,
+    "database": "fund_private",
+    "table": "amac_fund_info"
+  },
+  "amac_manager_classify_info": {
+    "frequency": "static",
+    "file_path": "downloaded_data/static/amac_manager_classify_info.csv",
+    "file_size_mb": 3.11,
+    "database": "fund_private",
+    "table": "amac_manager_classify_info"
+  },
+  "amac_manager_info": {
+    "frequency": "static",
+    "file_path": "downloaded_data/static/amac_manager_info.csv",
+    "file_size_mb": 2.46,
+    "database": "fund_private",
+    "table": "amac_manager_info"
+  },
+  "index_analysis_week_month_sw": {
+    "frequency": "weekly",
+    "file_path": "downloaded_data/weekly/index_analysis_week_month_sw.csv",
+    "file_size_mb": 0.0,
+    "database": "index",
+    "table": "index_analysis_weekly_sw"
+  },
+  "index_analysis_weekly_sw": {
+    "frequency": "weekly",
+    "file_path": "downloaded_data/weekly/index_analysis_weekly_sw.csv",
+    "file_size_mb": 0.0,
+    "database": "index",
+    "table": "index_analysis_weekly_sw"
+  },
+  "macro_usa_rig_count": {
+    "frequency": "weekly",
+    "file_path": "downloaded_data/weekly/macro_usa_rig_count.csv",
+    "file_size_mb": 0.1,
+    "database": "macro",
+    "table": "macro_usa_rig_count"
+  },
+  "movie_boxoffice_cinema_weekly": {
+    "frequency": "weekly",
+    "file_path": "downloaded_data/weekly/movie_boxoffice_cinema_weekly.csv",
+    "file_size_mb": 0.01,
+    "database": "unknown",
+    "table": "movie_boxoffice_cinema_weekly"
+  },
+  "movie_boxoffice_weekly": {
+    "frequency": "weekly",
+    "file_path": "downloaded_data/weekly/movie_boxoffice_weekly.csv",
+    "file_size_mb": 0.0,
+    "database": "unknown",
+    "table": "movie_boxoffice_weekly"
+  },
+  "hf_sp_500": {
+    "frequency": "yearly",
+    "file_path": "downloaded_data/yearly/hf_sp_500.csv",
+    "file_size_mb": 9.13,
+    "database": "unknown",
+    "table": "hf_sp_500"
+  },
+  "hurun_rank": {
+    "frequency": "yearly",
+    "file_path": "downloaded_data/yearly/hurun_rank.csv",
+    "file_size_mb": 0.05,
+    "database": "unknown",
+    "table": "hurun_rank"
+  },
+  "macro_australia_cpi_yearly": {
+    "frequency": "yearly",
+    "file_path": "downloaded_data/yearly/macro_australia_cpi_yearly.csv",
+    "file_size_mb": 0.0,
+    "database": "macro",
+    "table": "macro_australia_cpi_yearly"
+  },
+  "macro_canada_core_cpi_yearly": {
+    "frequency": "yearly",
+    "file_path": "downloaded_data/yearly/macro_canada_core_cpi_yearly.csv",
+    "file_size_mb": 0.01,
+    "database": "macro",
+    "table": "macro_canada_core_cpi_yearly"
+  },
+  "macro_canada_cpi_yearly": {
+    "frequency": "yearly",
+    "file_path": "downloaded_data/yearly/macro_canada_cpi_yearly.csv",
+    "file_size_mb": 0.01,
+    "database": "macro",
+    "table": "macro_canada_cpi_yearly"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-02-20T12:58:26.646985",
+  "duration_seconds": 202.785188,
+  "stats": {
+    "total": 759,
+    "success": 757,
+    "failed": 2,
+    "skipped": 0,
+    "total_rows": 2054328,
+    "errors": [
+      {
+        "interface": "stock_hold_control_cninfo",
+        "error": "Conversion Error: Could not convert string '一致行动人' to DOUBLE when casting from source column 控股数量"
+      },
+      {
+        "interface": "stock_us_spot",
+        "error": "Conversion Error: Could not convert string '1.21%' to DOUBLE when casting from source column high"
+      }
+    ]
+  }
+}

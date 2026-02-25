@@ -1,0 +1,291 @@
+{
+  "perfect_match": [
+    {
+      "interface": "amac_fund_abs",
+      "database": "fund_private",
+      "table": "amac_fund_abs",
+      "csv_rows": 11020,
+      "db_rows": 11020,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_composite_index_cbond",
+      "database": "bond",
+      "table": "bond_composite_index_cbond",
+      "csv_rows": 6033,
+      "db_rows": 6033,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_new_composite_index_cbond",
+      "database": "bond",
+      "table": "bond_new_composite_index_cbond",
+      "csv_rows": 6033,
+      "db_rows": 6033,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "drewry_wci_index",
+      "database": "index",
+      "table": "drewry_wci_index",
+      "csv_rows": 512,
+      "db_rows": 512,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_cb_adj_logs_jsl",
+      "database": "bond",
+      "table": "bond_cb_adj_logs_jsl",
+      "csv_rows": 3,
+      "db_rows": 3,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_cb_index_jsl",
+      "database": "bond",
+      "table": "bond_cb_index_jsl",
+      "csv_rows": 250,
+      "db_rows": 250,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_cb_jsl",
+      "database": "bond",
+      "table": "bond_cb_jsl",
+      "csv_rows": 30,
+      "db_rows": 30,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_deal_summary_sse",
+      "database": "bond",
+      "table": "bond_deal_summary_sse",
+      "csv_rows": 14,
+      "db_rows": 14,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_spot_deal",
+      "database": "bond",
+      "table": "bond_spot_deal",
+      "csv_rows": 207,
+      "db_rows": 207,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_spot_quote",
+      "database": "bond",
+      "table": "bond_spot_quote",
+      "csv_rows": 15,
+      "db_rows": 15,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "bond_zh_hs_cov_spot",
+      "database": "bond",
+      "table": "bond_zh_hs_cov_spot",
+      "csv_rows": 389,
+      "db_rows": 389,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "amac_fund_info",
+      "database": "fund_private",
+      "table": "amac_fund_info",
+      "csv_rows": 200000,
+      "db_rows": 200000,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "amac_manager_classify_info",
+      "database": "fund_private",
+      "table": "amac_manager_classify_info",
+      "csv_rows": 19137,
+      "db_rows": 19137,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "amac_manager_info",
+      "database": "fund_private",
+      "table": "amac_manager_info",
+      "csv_rows": 19137,
+      "db_rows": 19137,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "index_analysis_weekly_sw",
+      "database": "index",
+      "table": "index_analysis_weekly_sw",
+      "csv_rows": 9,
+      "db_rows": 9,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "macro_usa_rig_count",
+      "database": "macro",
+      "table": "macro_usa_rig_count",
+      "csv_rows": 1896,
+      "db_rows": 1896,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "macro_australia_cpi_yearly",
+      "database": "macro",
+      "table": "macro_australia_cpi_yearly",
+      "csv_rows": 73,
+      "db_rows": 73,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "macro_canada_core_cpi_yearly",
+      "database": "macro",
+      "table": "macro_canada_core_cpi_yearly",
+      "csv_rows": 216,
+      "db_rows": 216,
+      "match": true,
+      "status": "perfect_match"
+    },
+    {
+      "interface": "macro_canada_cpi_yearly",
+      "database": "macro",
+      "table": "macro_canada_cpi_yearly",
+      "csv_rows": 217,
+      "db_rows": 217,
+      "match": true,
+      "status": "perfect_match"
+    }
+  ],
+  "close_match": [],
+  "not_imported": [],
+  "row_count_mismatch": [
+    {
+      "interface": "index_analysis_week_month_sw",
+      "database": "index",
+      "table": "index_analysis_weekly_sw",
+      "csv_rows": 313,
+      "db_rows": 9,
+      "match": false,
+      "status": "row_count_mismatch"
+    }
+  ],
+  "table_not_found": [],
+  "database_unknown": [
+    {
+      "interface": "air_city_table",
+      "database": "unknown",
+      "table": "air_city_table",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "air_quality_hebei",
+      "database": "unknown",
+      "table": "air_quality_hebei",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "air_quality_hist",
+      "database": "unknown",
+      "table": "air_quality_hist",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "air_quality_rank",
+      "database": "unknown",
+      "table": "air_quality_rank",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "car_sale_rank_gasgoo",
+      "database": "unknown",
+      "table": "car_sale_rank_gasgoo",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "fx_pair_quote",
+      "database": "unknown",
+      "table": "fx_pair_quote",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "business_value_artist",
+      "database": "unknown",
+      "table": "business_value_artist",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "movie_boxoffice_cinema_weekly",
+      "database": "unknown",
+      "table": "movie_boxoffice_cinema_weekly",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "movie_boxoffice_weekly",
+      "database": "unknown",
+      "table": "movie_boxoffice_weekly",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "hf_sp_500",
+      "database": "unknown",
+      "table": "hf_sp_500",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    },
+    {
+      "interface": "hurun_rank",
+      "database": "unknown",
+      "table": "hurun_rank",
+      "csv_rows": 0,
+      "db_rows": 0,
+      "match": false,
+      "status": "database_unknown"
+    }
+  ],
+  "other_errors": []
+}

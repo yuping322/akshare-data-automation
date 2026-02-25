@@ -1,0 +1,134 @@
+{
+  "test_info": {
+    "start_time": "2026-02-21T09:23:17.784113",
+    "end_time": "2026-02-21T09:23:32.696993",
+    "duration_seconds": 14.91288,
+    "duration_minutes": 0.248548,
+    "dry_run": true
+  },
+  "summary": {
+    "total_databases": 8,
+    "success_databases": 8,
+    "failed_databases": 0,
+    "total_interfaces": 759,
+    "total_success": 759,
+    "total_failed": 0,
+    "total_skipped": 0,
+    "total_new_rows": 5382
+  },
+  "performance": {
+    "max_duration_seconds": 14.889608863717282,
+    "min_duration_seconds": 5.374296591487856,
+    "avg_duration_seconds": 10.575806577819163,
+    "slowest_database": "qdii",
+    "fastest_database": "bond",
+    "rating": "优秀",
+    "comment": "性能超出预期，更新速度非常快"
+  },
+  "database_results": {
+    "bond": {
+      "database": "bond",
+      "status": "success",
+      "start_time": "2026-02-21T09:23:17.792316",
+      "end_time": "2026-02-21T09:23:23.176393",
+      "duration_seconds": 5.374296591487856,
+      "interface_count": 34,
+      "success_count": 34,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "new_rows": 631,
+      "dry_run": true
+    },
+    "futures": {
+      "database": "futures",
+      "status": "success",
+      "start_time": "2026-02-21T09:23:17.792556",
+      "end_time": "2026-02-21T09:23:25.345074",
+      "duration_seconds": 7.542278100079837,
+      "interface_count": 33,
+      "success_count": 33,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "new_rows": 853,
+      "dry_run": true
+    },
+    "macro": {
+      "database": "macro",
+      "status": "success",
+      "start_time": "2026-02-21T09:23:17.789753",
+      "end_time": "2026-02-21T09:23:25.544453",
+      "duration_seconds": 7.740735685097011,
+      "interface_count": 206,
+      "success_count": 206,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "new_rows": 642,
+      "dry_run": true
+    },
+    "stock": {
+      "database": "stock",
+      "status": "success",
+      "start_time": "2026-02-21T09:23:17.787275",
+      "end_time": "2026-02-21T09:23:26.972049",
+      "duration_seconds": 9.168903705841648,
+      "interface_count": 328,
+      "success_count": 328,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "new_rows": 708,
+      "dry_run": true
+    },
+    "fund_public": {
+      "database": "fund_public",
+      "status": "success",
+      "start_time": "2026-02-21T09:23:17.790192",
+      "end_time": "2026-02-21T09:23:30.518566",
+      "duration_seconds": 12.718521492983285,
+      "interface_count": 68,
+      "success_count": 68,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "new_rows": 945,
+      "dry_run": true
+    },
+    "fund_private": {
+      "database": "fund_private",
+      "status": "success",
+      "start_time": "2026-02-21T09:23:17.790844",
+      "end_time": "2026-02-21T09:23:31.087798",
+      "duration_seconds": 13.285324241143751,
+      "interface_count": 6,
+      "success_count": 6,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "new_rows": 445,
+      "dry_run": true
+    },
+    "index": {
+      "database": "index",
+      "status": "success",
+      "start_time": "2026-02-21T09:23:17.791731",
+      "end_time": "2026-02-21T09:23:31.688268",
+      "duration_seconds": 13.886783942202626,
+      "interface_count": 82,
+      "success_count": 82,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "new_rows": 524,
+      "dry_run": true
+    },
+    "qdii": {
+      "database": "qdii",
+      "status": "success",
+      "start_time": "2026-02-21T09:23:17.792732",
+      "end_time": "2026-02-21T09:23:32.695105",
+      "duration_seconds": 14.889608863717282,
+      "interface_count": 2,
+      "success_count": 2,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "new_rows": 634,
+      "dry_run": true
+    }
+  }
+}

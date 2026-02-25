@@ -1,0 +1,42 @@
+# AKShare数据自动更新 - 8个数据库并行执行
+# 每天凌晨2点同时更新所有数据库
+# 
+# 使用方法:
+#   1. 编辑此文件，将路径替换为您的实际路径
+#   2. 执行: crontab crontab_config.txt
+#   3. 验证: crontab -l
+#
+# 注意事项:
+#   - 确保Python3路径正确（使用 which python3 查看）
+#   - 确保工作目录路径正确
+#   - 确保logs目录已创建（mkdir -p logs）
+#   - 8个任务将同时并行执行，预计30-60分钟完成
+#
+# 性能说明:
+#   - 并行执行: 30-60分钟（推荐）
+#   - 串行执行: 2-4小时
+#   - 性能提升: 4-8倍
+
+# stock数据库（328个接口，最耗时）
+0 2 * * * cd /Users/yuping/Downloads/ossdata && python3 db_generator/update_by_database.py --database stock >> logs/cron_stock.log 2>&1
+
+# macro数据库（206个接口）
+0 2 * * * cd /Users/yuping/Downloads/ossdata && python3 db_generator/update_by_database.py --database macro >> logs/cron_macro.log 2>&1
+
+# fund_public数据库（68个接口）
+0 2 * * * cd /Users/yuping/Downloads/ossdata && python3 db_generator/update_by_database.py --database fund_public >> logs/cron_fund_public.log 2>&1
+
+# fund_private数据库（6个接口）
+0 2 * * * cd /Users/yuping/Downloads/ossdata && python3 db_generator/update_by_database.py --database fund_private >> logs/cron_fund_private.log 2>&1
+
+# index数据库（82个接口）
+0 2 * * * cd /Users/yuping/Downloads/ossdata && python3 db_generator/update_by_database.py --database index >> logs/cron_index.log 2>&1
+
+# bond数据库（34个接口）
+0 2 * * * cd /Users/yuping/Downloads/ossdata && python3 db_generator/update_by_database.py --database bond >> logs/cron_bond.log 2>&1
+
+# futures数据库（33个接口）
+0 2 * * * cd /Users/yuping/Downloads/ossdata && python3 db_generator/update_by_database.py --database futures >> logs/cron_futures.log 2>&1
+
+# qdii数据库（2个接口）
+0 2 * * * cd /Users/yuping/Downloads/ossdata && python3 db_generator/update_by_database.py --database qdii >> logs/cron_qdii.log 2>&1

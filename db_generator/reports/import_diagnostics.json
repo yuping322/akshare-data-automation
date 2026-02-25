@@ -1,0 +1,703 @@
+{
+  "table_not_found": [
+    {
+      "interface": "amac_fund_abs",
+      "database": "fund_public",
+      "table": "amac_fund_abs",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/static/amac_fund_abs.csv",
+      "status": "table_not_found",
+      "details": {
+        "csv_columns": [
+          "编号",
+          "备案编号",
+          "专项计划全称",
+          "管理人",
+          "托管人",
+          "成立日期",
+          "预期到期时间",
+          "备案通过时间"
+        ],
+        "csv_column_count": 8,
+        "available_tables": [
+          "fund_announcement_dividend_em",
+          "fund_announcement_personnel_em",
+          "fund_announcement_report_em",
+          "fund_aum_em",
+          "fund_aum_hist_em",
+          "fund_aum_trend_em",
+          "fund_balance_position_lg",
+          "fund_cf_em",
+          "fund_etf_category_sina",
+          "fund_etf_category_ths"
+        ]
+      }
+    },
+    {
+      "interface": "amac_fund_info",
+      "database": "fund_public",
+      "table": "amac_fund_info",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/static/amac_fund_info.csv",
+      "status": "table_not_found",
+      "details": {
+        "csv_columns": [
+          "基金名称",
+          "私募基金管理人名称",
+          "私募基金管理人类型",
+          "运行状态",
+          "备案时间",
+          "建立时间",
+          "托管人名称"
+        ],
+        "csv_column_count": 7,
+        "available_tables": [
+          "fund_announcement_dividend_em",
+          "fund_announcement_personnel_em",
+          "fund_announcement_report_em",
+          "fund_aum_em",
+          "fund_aum_hist_em",
+          "fund_aum_trend_em",
+          "fund_balance_position_lg",
+          "fund_cf_em",
+          "fund_etf_category_sina",
+          "fund_etf_category_ths"
+        ]
+      }
+    },
+    {
+      "interface": "index_analysis_week_month_sw",
+      "database": "index",
+      "table": "index_analysis_week_month_sw",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/weekly/index_analysis_week_month_sw.csv",
+      "status": "table_not_found",
+      "details": {
+        "csv_columns": [
+          "date"
+        ],
+        "csv_column_count": 1,
+        "available_tables": [
+          "drewry_wci_index",
+          "index_ai_cx",
+          "index_all_cni",
+          "index_analysis_daily_sw",
+          "index_analysis_monthly_sw",
+          "index_analysis_weekly_sw",
+          "index_awpr_cx",
+          "index_bei_cx",
+          "index_bi_cx",
+          "index_cci_cx"
+        ]
+      }
+    }
+  ],
+  "file_not_found": [],
+  "column_mismatch": [
+    {
+      "interface": "bond_cb_index_jsl",
+      "database": "bond",
+      "table": "bond_cb_index_jsl",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/quarterly/bond_cb_index_jsl.csv",
+      "status": "column_count_mismatch",
+      "details": {
+        "csv_columns": [
+          "price_dt",
+          "price",
+          "amount",
+          "volume",
+          "count",
+          "increase_val",
+          "increase_rt",
+          "avg_price",
+          "mid_price",
+          "mid_convert_value",
+          "avg_dblow",
+          "avg_premium_rt",
+          "mid_premium_rt",
+          "avg_ytm_rt",
+          "temperature",
+          "turnover_rt",
+          "price_90",
+          "price_90_100",
+          "price_100_110",
+          "price_110_120",
+          "price_120_130",
+          "price_130",
+          "increase_rt_90",
+          "increase_rt_90_100",
+          "increase_rt_100_110",
+          "increase_rt_110_120",
+          "increase_rt_120_130",
+          "increase_rt_130",
+          "idx_price",
+          "idx_increase_rt"
+        ],
+        "csv_column_count": 30,
+        "db_columns": [
+          "price_dt",
+          "price",
+          "amount",
+          "volume",
+          "count",
+          "increase_val",
+          "increase_rt",
+          "avg_price",
+          "mid_price",
+          "mid_convert_value",
+          "avg_dblow",
+          "avg_premium_rt",
+          "mid_premium_rt",
+          "avg_ytm_rt",
+          "turnover_rt",
+          "price_90",
+          "price_90_100",
+          "price_100_110",
+          "price_110_120",
+          "price_120_130",
+          "price_130",
+          "increase_rt_90",
+          "increase_rt_90_100",
+          "increase_rt_100_110",
+          "increase_rt_110_120",
+          "increase_rt_120_130",
+          "increase_rt_130",
+          "idx_price",
+          "idx_increase_rt"
+        ],
+        "db_column_count": 29,
+        "csv_only": [
+          "temperature"
+        ],
+        "db_only": []
+      }
+    },
+    {
+      "interface": "bond_zh_hs_cov_spot",
+      "database": "bond",
+      "table": "bond_zh_hs_cov_spot",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/realtime/bond_zh_hs_cov_spot.csv",
+      "status": "column_count_mismatch",
+      "details": {
+        "csv_columns": [
+          "symbol",
+          "name",
+          "trade",
+          "pricechange",
+          "changepercent",
+          "buy",
+          "sell",
+          "settlement",
+          "open",
+          "high",
+          "low",
+          "volume",
+          "amount",
+          "code",
+          "ticktime"
+        ],
+        "csv_column_count": 15,
+        "db_columns": [
+          "_"
+        ],
+        "db_column_count": 1,
+        "csv_only": [
+          "symbol",
+          "name",
+          "trade",
+          "pricechange",
+          "changepercent",
+          "buy",
+          "sell",
+          "settlement",
+          "open",
+          "high",
+          "low",
+          "volume",
+          "amount",
+          "code",
+          "ticktime"
+        ],
+        "db_only": [
+          "_"
+        ]
+      }
+    }
+  ],
+  "database_unknown": [
+    {
+      "interface": "air_city_table",
+      "database": "unknown",
+      "table": "air_city_table",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/static/air_city_table.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "air_quality_hebei",
+      "database": "unknown",
+      "table": "air_quality_hebei",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/quarterly/air_quality_hebei.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "air_quality_hist",
+      "database": "unknown",
+      "table": "air_quality_hist",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/daily/air_quality_hist.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "air_quality_rank",
+      "database": "unknown",
+      "table": "air_quality_rank",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/monthly/air_quality_rank.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "car_sale_rank_gasgoo",
+      "database": "unknown",
+      "table": "car_sale_rank_gasgoo",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/monthly/car_sale_rank_gasgoo.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "fx_pair_quote",
+      "database": "unknown",
+      "table": "fx_pair_quote",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/quarterly/fx_pair_quote.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "business_value_artist",
+      "database": "unknown",
+      "table": "business_value_artist",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/realtime/business_value_artist.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "amac_manager_classify_info",
+      "database": "unknown",
+      "table": "amac_manager_classify_info",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/static/amac_manager_classify_info.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "amac_manager_info",
+      "database": "unknown",
+      "table": "amac_manager_info",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/static/amac_manager_info.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "movie_boxoffice_cinema_weekly",
+      "database": "unknown",
+      "table": "movie_boxoffice_cinema_weekly",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/weekly/movie_boxoffice_cinema_weekly.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "movie_boxoffice_weekly",
+      "database": "unknown",
+      "table": "movie_boxoffice_weekly",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/weekly/movie_boxoffice_weekly.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "hf_sp_500",
+      "database": "unknown",
+      "table": "hf_sp_500",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/yearly/hf_sp_500.csv",
+      "status": "database_unknown",
+      "details": {}
+    },
+    {
+      "interface": "hurun_rank",
+      "database": "unknown",
+      "table": "hurun_rank",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/yearly/hurun_rank.csv",
+      "status": "database_unknown",
+      "details": {}
+    }
+  ],
+  "success": [
+    {
+      "interface": "bond_composite_index_cbond",
+      "database": "bond",
+      "table": "bond_composite_index_cbond",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/monthly/bond_composite_index_cbond.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "date",
+          "value"
+        ],
+        "csv_column_count": 2,
+        "db_columns": [
+          "date",
+          "value"
+        ],
+        "db_column_count": 2
+      }
+    },
+    {
+      "interface": "bond_new_composite_index_cbond",
+      "database": "bond",
+      "table": "bond_new_composite_index_cbond",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/monthly/bond_new_composite_index_cbond.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "date",
+          "value"
+        ],
+        "csv_column_count": 2,
+        "db_columns": [
+          "date",
+          "value"
+        ],
+        "db_column_count": 2
+      }
+    },
+    {
+      "interface": "drewry_wci_index",
+      "database": "index",
+      "table": "drewry_wci_index",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/monthly/drewry_wci_index.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "date",
+          "wci"
+        ],
+        "csv_column_count": 2,
+        "db_columns": [
+          "date",
+          "wci"
+        ],
+        "db_column_count": 2
+      }
+    },
+    {
+      "interface": "bond_cb_adj_logs_jsl",
+      "database": "bond",
+      "table": "bond_cb_adj_logs_jsl",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/quarterly/bond_cb_adj_logs_jsl.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "转债名称",
+          "股东大会日",
+          "下修前转股价",
+          "下修后转股价",
+          "新转股价生效日期",
+          "下修底价"
+        ],
+        "csv_column_count": 6,
+        "db_columns": [
+          "转债名称",
+          "股东大会日",
+          "下修前转股价",
+          "下修后转股价",
+          "新转股价生效日期",
+          "下修底价"
+        ],
+        "db_column_count": 6
+      }
+    },
+    {
+      "interface": "bond_cb_jsl",
+      "database": "bond",
+      "table": "bond_cb_jsl",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/quarterly/bond_cb_jsl.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "代码",
+          "转债名称",
+          "现价",
+          "涨跌幅",
+          "正股代码",
+          "正股名称",
+          "正股价",
+          "正股涨跌",
+          "正股PB",
+          "转股价",
+          "转股价值",
+          "转股溢价率",
+          "债券评级",
+          "回售触发价",
+          "强赎触发价",
+          "转债占比",
+          "到期时间",
+          "剩余年限",
+          "剩余规模",
+          "成交额",
+          "换手率",
+          "到期税前收益",
+          "双低"
+        ],
+        "csv_column_count": 23,
+        "db_columns": [
+          "代码",
+          "转债名称",
+          "现价",
+          "涨跌幅",
+          "正股代码",
+          "正股名称",
+          "正股价",
+          "正股涨跌",
+          "正股PB",
+          "转股价",
+          "转股价值",
+          "转股溢价率",
+          "债券评级",
+          "回售触发价",
+          "强赎触发价",
+          "转债占比",
+          "到期时间",
+          "剩余年限",
+          "剩余规模",
+          "成交额",
+          "换手率",
+          "到期税前收益",
+          "双低"
+        ],
+        "db_column_count": 23
+      }
+    },
+    {
+      "interface": "bond_deal_summary_sse",
+      "database": "bond",
+      "table": "bond_deal_summary_sse",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/realtime/bond_deal_summary_sse.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "债券类型",
+          "当日成交笔数",
+          "当日成交金额",
+          "当年成交笔数",
+          "当年成交金额",
+          "数据日期"
+        ],
+        "csv_column_count": 6,
+        "db_columns": [
+          "债券类型",
+          "当日成交笔数",
+          "当日成交金额",
+          "当年成交笔数",
+          "当年成交金额",
+          "数据日期"
+        ],
+        "db_column_count": 6
+      }
+    },
+    {
+      "interface": "bond_spot_deal",
+      "database": "bond",
+      "table": "bond_spot_deal",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/realtime/bond_spot_deal.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "债券简称",
+          "成交净价",
+          "最新收益率",
+          "涨跌",
+          "加权收益率",
+          "交易量"
+        ],
+        "csv_column_count": 6,
+        "db_columns": [
+          "债券简称",
+          "成交净价",
+          "最新收益率",
+          "涨跌",
+          "加权收益率",
+          "交易量"
+        ],
+        "db_column_count": 6
+      }
+    },
+    {
+      "interface": "bond_spot_quote",
+      "database": "bond",
+      "table": "bond_spot_quote",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/realtime/bond_spot_quote.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "报价机构",
+          "债券简称",
+          "买入净价",
+          "卖出净价",
+          "买入收益率",
+          "卖出收益率"
+        ],
+        "csv_column_count": 6,
+        "db_columns": [
+          "报价机构",
+          "债券简称",
+          "买入净价",
+          "卖出净价",
+          "买入收益率",
+          "卖出收益率"
+        ],
+        "db_column_count": 6
+      }
+    },
+    {
+      "interface": "index_analysis_weekly_sw",
+      "database": "index",
+      "table": "index_analysis_weekly_sw",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/weekly/index_analysis_weekly_sw.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "指数代码",
+          "指数名称",
+          "发布日期",
+          "收盘指数",
+          "成交量",
+          "涨跌幅",
+          "换手率",
+          "市盈率",
+          "市净率",
+          "均价",
+          "成交额占比",
+          "流通市值",
+          "平均流通市值",
+          "股息率"
+        ],
+        "csv_column_count": 14,
+        "db_columns": [
+          "指数代码",
+          "指数名称",
+          "发布日期",
+          "收盘指数",
+          "成交量",
+          "涨跌幅",
+          "换手率",
+          "市盈率",
+          "市净率",
+          "均价",
+          "成交额占比",
+          "流通市值",
+          "平均流通市值",
+          "股息率"
+        ],
+        "db_column_count": 14
+      }
+    },
+    {
+      "interface": "macro_usa_rig_count",
+      "database": "macro",
+      "table": "macro_usa_rig_count",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/weekly/macro_usa_rig_count.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "日期",
+          "钻井总数_钻井数",
+          "钻井总数_变化",
+          "美国石油钻井_钻井数",
+          "美国石油钻井_变化",
+          "混合钻井_钻井数",
+          "混合钻井_变化",
+          "美国天然气钻井_钻井数",
+          "美国天然气钻井_变化"
+        ],
+        "csv_column_count": 9,
+        "db_columns": [
+          "日期",
+          "钻井总数_钻井数",
+          "钻井总数_变化",
+          "美国石油钻井_钻井数",
+          "美国石油钻井_变化",
+          "混合钻井_钻井数",
+          "混合钻井_变化",
+          "美国天然气钻井_钻井数",
+          "美国天然气钻井_变化"
+        ],
+        "db_column_count": 9
+      }
+    },
+    {
+      "interface": "macro_australia_cpi_yearly",
+      "database": "macro",
+      "table": "macro_australia_cpi_yearly",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/yearly/macro_australia_cpi_yearly.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "时间",
+          "前值",
+          "现值",
+          "发布日期"
+        ],
+        "csv_column_count": 4,
+        "db_columns": [
+          "时间",
+          "前值",
+          "现值",
+          "发布日期"
+        ],
+        "db_column_count": 4
+      }
+    },
+    {
+      "interface": "macro_canada_core_cpi_yearly",
+      "database": "macro",
+      "table": "macro_canada_core_cpi_yearly",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/yearly/macro_canada_core_cpi_yearly.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "时间",
+          "前值",
+          "现值",
+          "发布日期"
+        ],
+        "csv_column_count": 4,
+        "db_columns": [
+          "时间",
+          "前值",
+          "现值",
+          "发布日期"
+        ],
+        "db_column_count": 4
+      }
+    },
+    {
+      "interface": "macro_canada_cpi_yearly",
+      "database": "macro",
+      "table": "macro_canada_cpi_yearly",
+      "file_path": "/Users/yuping/Downloads/akshare/akshare_analysis_tools/data_downloader/downloaded_data/yearly/macro_canada_cpi_yearly.csv",
+      "status": "success",
+      "details": {
+        "csv_columns": [
+          "时间",
+          "前值",
+          "现值",
+          "发布日期"
+        ],
+        "csv_column_count": 4,
+        "db_columns": [
+          "时间",
+          "前值",
+          "现值",
+          "发布日期"
+        ],
+        "db_column_count": 4
+      }
+    }
+  ]
+}

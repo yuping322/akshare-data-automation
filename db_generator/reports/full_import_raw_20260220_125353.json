@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-02-20T12:53:53.490397",
+  "duration_seconds": 0.096592,
+  "stats": {
+    "total": 759,
+    "success": 0,
+    "failed": 0,
+    "skipped": 759,
+    "total_rows": 0,
+    "errors": []
+  }
+}

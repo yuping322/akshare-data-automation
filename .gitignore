@@ -1,0 +1,74 @@
+# 数据文件
+*.duckdb
+*.duckdb.wal
+*.csv
+*.parquet
+
+# 大数据目录
+stock_board_concept_info_ths/
+uploads/
+hangqing/
+stock_zh_a_hist_enhanced/
+duckdb/
+jukuan/
+price_data/
+duckdb_new/
+index_data/
+stock_zh_index_daily/
+stock_zh_a_spot_em/
+news/
+index/
+inventory_dlf_auto/
+stock_announcement/
+stock_main_fund_flow/
+data/
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 测试和缓存
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 环境变量
+.env
+.venv
+env/
+venv/
+ENV/
+
+# 临时文件
+*.tmp
+*.bak
+tt.py
